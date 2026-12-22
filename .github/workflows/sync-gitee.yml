@@ -1,4 +1,4 @@
-name: Sync Github To lorenzo_l
+name: 同步 Github 到 Gitee
 on:
   push:
     branches: [ main ]
@@ -11,11 +11,12 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Mirror to Gitee
+
+      - name: 镜像到Gitee
         uses: Yikun/hub-mirror-action@master
         with:
-          src: github/lorenzo-009
-          dst: gitee/这里填你的gitee用户名
+          src: github/lorenzo-009/shixi-hanjia01
+          dst: gitee/这里替换成你的Gitee用户名/shixi-hanjia01
+          auto_create: false
           dst_token: ${{ secrets.GITEE_TOKEN }}
-          dst_branch: main
           force_update: true
