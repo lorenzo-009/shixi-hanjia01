@@ -16,7 +16,7 @@ jobs:
       - name: Mirror to Gitee
         uses: wearerequired/git-mirror-action@master
         env:
-          SSH_PRIVATE_KEY: ${{ secrets.GITEE_SSH_PRIVATE_KEY }}
+          SSH_PRIVATE_KEY: ${{ secrets.GITEE_SSH_KEY }}
         with:
           source-repo: https://github.com/lorenzo-009/shixi-hanjia01.git
-          destination-repo: https://lorenzo_l:${{ secrets.GITEE_TOKEN }}@gitee.com/lorenzo_l/shixi-hanjia01.git
+          destination-repo: git@gitee.com:lorenzo_l/shixi-hanjia01.git
