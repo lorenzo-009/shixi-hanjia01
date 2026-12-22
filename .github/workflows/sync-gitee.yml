@@ -1,21 +1,22 @@
-name: 同步 Github 到 Gitee
+name: Sync to Gitee
 on:
   push:
     branches: [ main ]
   workflow_dispatch:
 
 jobs:
-  mirror:
+  sync:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout
+        uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
-      - name: 镜像到Gitee
-        uses: Yikun/hub-mirror-action@master
+      - name: Mirror to Gitee
+        uses: wearerequired/git-mirror-action@master
+        env:
+          SSH_PRIVATE_KEY: ${{ secrets.GITEE_SSH_PRIVATE_KEY }}
         with:
-          src: github/lorenzo-009/shixi-hanjia01
-          dst: gitee/lorenzo_l/shixi-hanjia01
-          dst_token: ${{ secrets.GITEE_TOKEN }}
-          force_update: true
+          source-repo: https://github.com/lorenzo-009/shixi-hanjia01.git
+          destination-repo: https://lorenzo_l:${{ secrets.GITEE_TOKEN }}@gitee.com/lorenzo_l/shixi-hanjia01.git
