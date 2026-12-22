@@ -16,6 +16,6 @@ jobs:
         uses: Yikun/hub-mirror-action@master
         with:
           src: github/lorenzo-009/shixi-hanjia01
-          dst: gitee/这里填你的gitee用户名/shixi-hanjia01
+          dst: gitee/lorenzo_l/shixi-hanjia01
           dst_token: ${{ secrets.GITEE_TOKEN }}
           force_update: true
