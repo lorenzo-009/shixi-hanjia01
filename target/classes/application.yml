@@ -8,7 +8,7 @@ spring:
     driver-class-name: com.mysql.cj.jdbc.Driver
     url: jdbc:mysql://127.0.0.1:3306/practice_lab?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&useSSL=false
     username: root
-    # 实测本机 root 密码为 1234（图片中的 123456 连接被拒绝，切勿写错）
+    # 实测本机 root 密码为 1234
     password: 1234
 
 mybatis:
