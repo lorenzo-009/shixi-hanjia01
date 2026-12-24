@@ -3,4 +3,7 @@ D:\hello\26-27hanjia-shixi\src\main\java\com\example\demo\controller\AuthControl
 D:\hello\26-27hanjia-shixi\src\main\java\com\example\demo\controller\DemoStudentController.java
 D:\hello\26-27hanjia-shixi\src\main\java\com\example\demo\dto\LoginDTO.java
 D:\hello\26-27hanjia-shixi\src\main\java\com\example\demo\dto\RegisterDTO.java
+D:\hello\26-27hanjia-shixi\src\main\java\com\example\demo\dto\StudentAddDTO.java
+D:\hello\26-27hanjia-shixi\src\main\java\com\example\demo\dto\StudentDeleteDTO.java
+D:\hello\26-27hanjia-shixi\src\main\java\com\example\demo\dto\StudentUpdateDTO.java
 D:\hello\26-27hanjia-shixi\src\main\java\com\example\demo\SpringBootEmptyApplication.java
