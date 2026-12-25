@@ -2,8 +2,11 @@ com\example\demo\dto\RegisterDTO.class
 com\example\demo\common\Result.class
 com\example\demo\dto\StudentDeleteDTO.class
 com\example\demo\dto\StudentUpdateDTO.class
+com\example\demo\config\WebConfig.class
+com\example\demo\util\JwtUtils.class
 com\example\demo\controller\AuthController.class
 com\example\demo\controller\DemoStudentController.class
 com\example\demo\dto\LoginDTO.class
+com\example\demo\config\JwtAuthInterceptor.class
 com\example\demo\dto\StudentAddDTO.class
 com\example\demo\SpringBootEmptyApplication.class

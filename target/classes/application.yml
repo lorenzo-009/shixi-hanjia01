@@ -20,3 +20,11 @@ mybatis:
 logging:
   level:
     root: info
+
+app:
+  jwt:
+    # false：不拦截业务接口（方便先演示无需登录）
+    # true ：/api/admin/** 必须带 Authorization: Bearer <token>，否则返回 HTTP 401
+    enabled: false
+    secret: ${JWT_SECRET:practice-lab-jwt-secret-key-change-me-2026}
+    expire-hours: 12
